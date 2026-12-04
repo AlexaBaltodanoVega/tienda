@@ -81,4 +81,10 @@ public class ProductoService {
     public List<Producto> consultaSQL(BigDecimal precioInf, BigDecimal precioSup) {
         return productoRepository.consultaSQL(precioInf, precioSup);
     }
+
+    // Practica 2
+    @Transactional(readOnly = true)
+    public List<Producto> consultaAmpliada(String texto) {
+        return productoRepository.findByDescripcionContainingIgnoreCaseOrderByDescripcion(texto);
+    }
 }

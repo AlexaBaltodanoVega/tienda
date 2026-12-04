@@ -6,7 +6,7 @@
     <body>
         <header th:replace="~{general/fragmentos :: header}"></header>
 
-        <section th:replace="~{categoria/fragmentos :: formulario}"></section>
+        <section th:replace="~{categoria/fragmentos :: formulario}"/>
         <section th:replace="~{categoria/fragmentos :: listado}"></section>
         
         <section th:replace="~{general/fragmentos :: confirmarEliminar(@{/categoria/eliminar},'idCategoria')}"></section>     
